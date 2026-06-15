@@ -15,6 +15,7 @@ st.markdown(
 
 # Examples of Streamlit components
 #test files
+st.title("Hello Welcome to AI 👋")
 
 
 st.text("Fixed width text")
