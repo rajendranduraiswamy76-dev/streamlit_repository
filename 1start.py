@@ -7,6 +7,8 @@ st.markdown(
 
     **There's :rainbow[so much] you can build!**
     
+    Additional details about Streamlit and its features can be found in the [Streamlit documentation](https://docs.streamlit.io/).
+    
     We prepared a few examples for you to get started. Just 
     click on the buttons above and discover what you can do 
     with Streamlit. 
